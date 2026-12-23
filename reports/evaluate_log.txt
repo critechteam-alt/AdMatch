@@ -1,0 +1,8 @@
+Global click rate                AUC 0.5000  log loss 0.2357  P@5 0.1717 (random 0.1733, 2170 users)
+Popularity (per-ad rate)         AUC 0.5800  log loss 0.2335  P@5 0.1849 (random 0.1733, 2170 users)
+Logistic regression (FM k=0)     AUC 0.5805  log loss 0.2335  P@5 0.1843 (random 0.1733, 2170 users)
+Factorization Machine (k=16)     AUC 0.5820  log loss 0.2335  P@5 0.1859 (random 0.1733, 2170 users)
+AUC FM - Popularity (per-ad rate): +0.0020  95% interval [+0.0004, +0.0037]
+AUC FM - Logistic regression (FM k=0): +0.0015  95% interval [-0.0001, +0.0029]
+  }
+saved reports/metrics.json, reports/examples.md and figures

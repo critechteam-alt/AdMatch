@@ -1,0 +1,60 @@
+[tune] k=8 lr=0.02 l2=1e-05 opt=adagrad
+        -> val AUC 0.5881  val loss 0.2346  best epoch 11
+[tune] k=8 lr=0.02 l2=0.0001 opt=adagrad
+        -> val AUC 0.5881  val loss 0.2346  best epoch 11
+[tune] k=8 lr=0.02 l2=0.001 opt=adagrad
+        -> val AUC 0.5879  val loss 0.2346  best epoch 11
+[tune] k=8 lr=0.05 l2=1e-05 opt=adagrad
+        -> val AUC 0.5879  val loss 0.2344  best epoch 4
+[tune] k=8 lr=0.05 l2=0.0001 opt=adagrad
+        -> val AUC 0.5880  val loss 0.2344  best epoch 4
+[tune] k=8 lr=0.05 l2=0.001 opt=adagrad
+        -> val AUC 0.5881  val loss 0.2344  best epoch 6
+[tune] k=8 lr=0.1 l2=1e-05 opt=adagrad
+        -> val AUC 0.5862  val loss 0.2346  best epoch 2
+[tune] k=8 lr=0.1 l2=0.0001 opt=adagrad
+        -> val AUC 0.5863  val loss 0.2346  best epoch 4
+[tune] k=8 lr=0.1 l2=0.001 opt=adagrad
+        -> val AUC 0.5872  val loss 0.2345  best epoch 4
+[tune] k=0 lr=0.05 l2=0.001 opt=adagrad
+        -> val AUC 0.5865  val loss 0.2346  best epoch 1
+[tune] k=4 lr=0.05 l2=0.001 opt=adagrad
+        -> val AUC 0.5881  val loss 0.2344  best epoch 4
+[tune] k=16 lr=0.05 l2=0.001 opt=adagrad
+        -> val AUC 0.5882  val loss 0.2344  best epoch 4
+[tune] k=32 lr=0.05 l2=0.001 opt=adagrad
+        -> val AUC 0.5878  val loss 0.2344  best epoch 4
+[tune] k=8 lr=0.5 l2=0.001 opt=sgd
+        -> val AUC 0.5861  val loss 0.2363  best epoch 11
+[tune] k=8 lr=2.0 l2=0.001 opt=sgd
+        -> val AUC 0.5854  val loss 0.2374  best epoch 4
+chosen FM settings: {'k': 16, 'lr': 0.05, 'l2': 0.001, 'opt': 'adagrad', 'epochs': 4}
+[final fm] {'k': 16, 'lr': 0.05, 'l2': 0.001, 'opt': 'adagrad', 'epochs': 4}  (epochs fixed in advance; the test day is not used to choose anything)
+  epoch  1  train loss 0.2428  eval loss 0.2336  eval AUC 0.5801  (6.3s)
+  epoch  2  train loss 0.2426  eval loss 0.2335  eval AUC 0.5813  (6.2s)
+  epoch  3  train loss 0.2425  eval loss 0.2335  eval AUC 0.5829  (6.1s)
+  epoch  4  train loss 0.2423  eval loss 0.2335  eval AUC 0.5820  (6.2s)
+[final lr] {'k': 0, 'lr': 0.05, 'l2': 0.001, 'opt': 'adagrad', 'epochs': 1}  (epochs fixed in advance; the test day is not used to choose anything)
+  epoch  1  train loss 0.2428  eval loss 0.2335  eval AUC 0.5805  (1.0s)
+{
+  "split": {
+    "train_rows": 1722902,
+    "test_rows": 230457,
+    "train_days": "1-7",
+    "test_day": 8
+  },
+  "fm": {
+    "k": 16,
+    "lr": 0.05,
+    "l2": 0.001,
+    "opt": "adagrad",
+    "epochs": 4
+  },
+  "lr": {
+    "k": 0,
+    "lr": 0.05,
+    "l2": 0.001,
+    "opt": "adagrad",
+    "epochs": 1
+  }
+}

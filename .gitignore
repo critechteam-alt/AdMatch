@@ -1,0 +1,16 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.claude/
+
+# raw data (1.1 GB, download from Kaggle, see README)
+data/raw/
+tests/sample_raw/
+
+# large processed files (rebuilt by src/data_prep.py); the app only needs
+# vocab.json and catalog.csv, which are kept
+data/processed/*
+!data/processed/vocab.json
+!data/processed/catalog.csv
+!data/processed/prep_stats.json

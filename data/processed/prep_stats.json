@@ -1,0 +1,46 @@
+{
+  "raw_impressions": 26557961,
+  "days": [
+    "2017-05-06",
+    "2017-05-07",
+    "2017-05-08",
+    "2017-05-09",
+    "2017-05-10",
+    "2017-05-11",
+    "2017-05-12",
+    "2017-05-13"
+  ],
+  "distinct_ads": 806874,
+  "catalog_impressions": 2054994,
+  "price_ranges": [
+    "\u00a52-89",
+    "\u00a589-129",
+    "\u00a5129-179",
+    "\u00a5179-331",
+    "\u00a5331-999"
+  ],
+  "profiles": 1061768,
+  "profile_missing_pct": {
+    "gender": 0.0,
+    "age": 0.0,
+    "consumption": 54.2,
+    "shopping": 0.0,
+    "student": 0.0,
+    "city": 32.5
+  },
+  "dropped_no_profile": 101635,
+  "rows": 1953359,
+  "users": 447195,
+  "click_rate_pct": 6.67,
+  "test_day": "2017-05-13",
+  "missing_in_rows_pct": {
+    "gender": 0.0,
+    "age": 0.0,
+    "consumption": 50.0,
+    "shopping": 0.0,
+    "student": 0.0,
+    "city": 25.9,
+    "brand": 46.9
+  },
+  "n_features": 488
+}
