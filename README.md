@@ -1,5 +1,7 @@
 # AdMatch: personalised ad recommendation with a from-scratch Factorization Machine
 
+**Live app:** https://admatch.streamlit.app
+
 You choose six values about yourself (gender, age group, consumption level, shopping depth, student or not, city level). AdMatch then ranks a fixed catalog of 300 real Taobao ads by how likely you are to click each one, and shows your top 5 with a reason for each. When you change a value, it shows the list before and after.
 
 The model is a Factorization Machine written in NumPy only. The forward pass, loss, hand-derived gradients, the optimisers and all metrics are our own code. Pandas is used only to read the CSV files, Matplotlib for graphs and Streamlit for the page.
